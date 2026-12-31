@@ -1,0 +1,17 @@
+{
+  "name": "CWS Insights — Communications Analytics Dashboard",
+  "short_name": "CWS Insights",
+  "description": "Privacy-first communications analytics dashboard for the Centre for Wildlife Studies (Bengaluru).",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#faf8f4",
+  "theme_color": "#133526",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
